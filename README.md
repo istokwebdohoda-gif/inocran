@@ -10,6 +10,17 @@
 
 Просто откройте `index.html` двойным кликом — сайт полностью работает офлайн, шрифты лежат в комплекте. Локальный сервер не обязателен, но при желании можно запустить любой статический сервер из папки проекта, например `python -m http.server 8000`, и открыть `http://localhost:8000`.
 
+## Публикация на GitHub Pages
+
+В репозитории `inocran` должны лежать `index.html` и папки `css/`, `js/`, `fonts/` — все на одном уровне, без лишней вложенной папки.
+
+1. Распакуйте архив `anna-sokolova-languages-site.zip` (или возьмите файлы из этой папки).
+2. На странице репозитория: **Add file → Upload files**, перетащите `index.html` и папки `css`, `js`, `fonts` (можно и `README.md`), затем **Commit changes**.
+3. **Settings → Pages → Build and deployment**: Source — **Deploy from a branch**, Branch — **main**, папка — **/ (root)**, **Save**.
+4. Через 1–2 минуты сайт откроется по адресу `https://istokwebdohoda-gif.github.io/inocran/`.
+
+Проверять лучше в инкогнито или с `Ctrl+F5`: GitHub Pages какое-то время отдаёт старый ответ 404 из кэша.
+
 ## Структура
 
 ```
