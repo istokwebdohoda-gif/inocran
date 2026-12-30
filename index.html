@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Анна Соколова — преподаватель английского, немецкого, французского, корейского и китайского. Онлайн-занятия под вашу цель: разговорная речь, IELTS, Goethe, DELF, TOPIK, HSK. Бесплатная диагностика." />
+  <meta name="theme-color" content="#0a0e1a" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Анна Соколова — преподаватель иностранных языков" />
+  <meta property="og:description" content="Заговорите на языке, который давно хотели: 5 языков, 70% практики на каждом уроке, бесплатная диагностика." />
+  <title>Анна Соколова — преподаватель иностранных языков | 5 языков онлайн</title>
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%236366f1'/%3E%3Cstop offset='1' stop-color='%2322d3ee'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='32' y='43' font-family='Arial' font-size='30' font-weight='700' fill='white' text-anchor='middle'%3E%D0%90%3C/text%3E%3C/svg%3E" />
+
+  <link rel="stylesheet" href="css/fonts.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== Шапка ===== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a class="logo" href="#home" aria-label="Анна Соколова — на главную">АС<span>.</span></a>
+
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <a class="nav__link active" href="#home">Главная</a>
+        <a class="nav__link" href="#languages">Языки</a>
+        <a class="nav__link" href="#about">Обо мне</a>
+        <a class="nav__link" href="#method">Методика</a>
+        <a class="nav__link" href="#pricing">Цены</a>
+        <a class="nav__link" href="#reviews">Отзывы</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Переключить тему">
+          <svg class="icon-sun" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+          </svg>
+          <svg class="icon-moon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z" />
+          </svg>
+        </button>
+        <a class="btn btn--primary btn--sm header__cta" href="#lead-form">Записаться</a>
+        <button class="icon-btn burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== Блок 1. Hero + меню ===== -->
+    <section class="hero" id="home">
+      <div class="hero__bg" aria-hidden="true">
+        <span class="blob blob--1"></span>
+        <span class="blob blob--2"></span>
+      </div>
+
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <span class="badge"><span class="badge__dot"></span>Идёт набор на январь · осталось 4 места</span>
+
+          <h1 class="hero__title">Заговорите<br>на языке, который<br><span class="gradient-text">давно хотели</span></h1>
+          <p class="hero__typed">Ваша цель — <span id="typed" class="typed">говорить свободно</span><span class="typed__cursor" aria-hidden="true"></span></p>
+          <p class="hero__text">
+            Английский, немецкий, французский, корейский и китайский — онлайн, под вашу цель
+            и в комфортном темпе. Без зубрёжки и страха ошибок: первые фразы на языке вы скажете
+            уже на бесплатной диагностике.
+          </p>
+
+          <div class="hero__buttons">
+            <a href="#lead-form" class="btn btn--primary">
+              Бесплатная диагностика
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+            </a>
+            <a href="#languages" class="btn btn--ghost">Выбрать язык</a>
+          </div>
+
+          <ul class="hero__socials" aria-label="Связаться со мной">
+            <li>
+              <a href="https://t.me/" target="_blank" rel="noopener" aria-label="Telegram">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z" /><path d="M22 2 11 13" /></svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://wa.me/79991234567" target="_blank" rel="noopener" aria-label="WhatsApp">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5 8.4 8.4 0 0 1-3.9-.9L3 21l1.9-5.4a8.4 8.4 0 0 1-.9-3.9A8.5 8.5 0 0 1 12.5 3h.5a8.5 8.5 0 0 1 8 8.5Z" /><path d="M9.2 8.9c.2-.4.5-.4.8-.4h.4c.2 0 .4 0 .6.5l.7 1.6c.1.3 0 .5-.1.7l-.5.6c-.1.2-.2.3 0 .6.4.7 1 1.3 1.7 1.7.3.2.5.1.6 0l.6-.7c.2-.2.4-.2.7-.1l1.6.8c.4.2.4.4.4.6v.5c0 .3-.1.6-.5.8-.4.3-1 .4-1.6.3-3.5-.6-6.3-3.4-6.9-6.9-.1-.6 0-1.2.3-1.6Z" /></svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://vk.com/" target="_blank" rel="noopener" aria-label="ВКонтакте">
+                <svg class="icon-fill" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.785 16.241s.288-.032.436-.191c.136-.145.132-.418.132-.418s-.02-1.28.576-1.469c.588-.187 1.343 1.241 2.143 1.791.605.415 1.064.324 1.064.324l2.137-.03s1.118-.069.588-.946c-.043-.072-.31-.65-1.593-1.838-1.343-1.395-1.163-1.21.455-3.71 1.018-1.542 1.47-2.48 1.14-2.88-.314-.38-2.252.062-2.252.062l-2.526.032s-.187-.026-.325.057c-.135.081-.222.27-.222.27s-.4 1.064-.933 1.97c-1.123 1.94-1.572 2.043-1.755 1.922-.427-.276-.32-1.108-.32-1.7 0-1.844.28-2.614-.545-2.813-.266-.066-1.222-.126-1.856-.114-1.42.023-2.682.132-2.682.132s-.497.093-.746.3c-.2.164-.103.513-.103.513s.4.043.867.21c.556.2.642.72.724 1.62.08 1.17.047 2.834-.145 3.452-.344.997-1.452.023-2.138-1.062-.67-1.06-1.176-2.32-1.176-2.32s-.21-.52-.61-.8c-.487-.343-1.17-.26-1.17-.26l-2.417.023s-.725.02-.99.334c-.236.28-.018.86-.018.86s1.984 4.64 4.23 6.97c2.06 2.14 4.4 2.0 4.4 2.0l1.67-.02z" /></svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero__visual reveal" data-delay="1">
+          <div class="hero-card">
+            <div class="hero-card__top">
+              <span class="hero-card__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="hero-card__file">my_program.js</span>
+            </div>
+            <pre class="hero-card__code" aria-label="Программа обучения: пять языков на выбор, цель — говорить, а не зубрить, 70 процентов практики, поддержка в чате, первый шаг — бесплатная диагностика"><code><span class="c-com">// ваш маршрут к языку</span>
+<span class="c-key">const</span> <span class="c-prop">program</span> = {
+  <span class="c-prop">languages</span>: <span class="c-str">'5 языков на выбор'</span>,
+  <span class="c-prop">goal</span>: <span class="c-str">'говорить, а не зубрить'</span>,
+  <span class="c-prop">practice</span>: <span class="c-num">70</span>%,
+  <span class="c-prop">support</span>: <span class="c-str">'в чате с преподавателем'</span>,
+  <span class="c-prop">firstStep</span>: <span class="c-str">'бесплатная диагностика'</span>,
+  <span class="c-prop">result</span>: <span class="c-str">'уверенная речь'</span>,
+  <span class="c-prop">start</span>: () =&gt; <span class="c-str">'уже сегодня'</span>
+};</code></pre>
+          </div>
+
+          <div class="hero__avatar" aria-hidden="true">АС</div>
+
+          <div class="chip chip--1"><span class="chip__dot"></span>9 лет практики</div>
+          <div class="chip chip--2">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+            120+ учеников
+          </div>
+          <div class="chip chip--3">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.6 5.6 6.1.8-4.5 4.2 1.1 6-5.3-3-5.3 3 1.1-6L3.3 9.4l6.1-.8L12 3Z" /></svg>
+            IELTS 7.5
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Блок 2. Языки ===== -->
+    <section class="section section--alt" id="languages">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-head__kicker">01 — Языки</span>
+          <h2 class="section-head__title">Пять языков. Одна цель — <span class="gradient-text">свободно говорить</span></h2>
+          <p class="section-head__sub">От первого «hello» до экзамена, переезда и переговоров. Программа собирается под вас — с нуля или с любого уровня.</p>
+        </div>
+
+        <div class="services services--languages">
+          <article class="service language-card reveal">
+            <div class="service__icon service__icon--lang" aria-hidden="true">EN</div>
+            <h3>Английский</h3>
+            <p>Разговорный английский, карьера в международной компании и подготовка к IELTS на 7.0+ — от уверенного A2 до свободного C1.</p>
+            <div class="service__tags"><span>A0–C1</span><span>IELTS / TOEFL</span><span>Для карьеры</span></div>
+            <div class="language-card__footer">
+              <div class="language-card__price"><span>Индивидуально · 60 мин</span><strong>от 2&nbsp;900&nbsp;₽</strong></div>
+              <button class="card-link js-choose-language" type="button" data-language="Английский">Выбрать
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="service language-card reveal" data-delay="1">
+            <div class="service__icon service__icon--lang" aria-hidden="true">DE</div>
+            <h3>Немецкий</h3>
+            <p>Немецкий для переезда, работы и учёбы: живая речь, грамматика без зубрёжки и подготовка к Goethe-Zertifikat B1–C1.</p>
+            <div class="service__tags"><span>A0–B2</span><span>Goethe / telc</span><span>Для переезда</span></div>
+            <div class="language-card__footer">
+              <div class="language-card__price"><span>Индивидуально · 60 мин</span><strong>от 2&nbsp;900&nbsp;₽</strong></div>
+              <button class="card-link js-choose-language" type="button" data-language="Немецкий">Выбрать
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="service language-card reveal">
+            <div class="service__icon service__icon--lang" aria-hidden="true">FR</div>
+            <h3>Французский</h3>
+            <p>Французский для путешествий, учёбы и экзаменов DELF/DALF. Много аудирования и разговора — с первого урока.</p>
+            <div class="service__tags"><span>A0–B2</span><span>DELF / DALF</span><span>Для учёбы</span></div>
+            <div class="language-card__footer">
+              <div class="language-card__price"><span>Индивидуально · 60 мин</span><strong>от 2&nbsp;900&nbsp;₽</strong></div>
+              <button class="card-link js-choose-language" type="button" data-language="Французский">Выбрать
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="service language-card reveal" data-delay="1">
+            <div class="service__icon service__icon--lang" aria-hidden="true">KO</div>
+            <h3>Корейский</h3>
+            <p>Корейский с нуля: хангыль, произношение и живая речь. Готовлю к TOPIK I–II и помогаю заговорить без страха ошибок.</p>
+            <div class="service__tags"><span>С нуля</span><span>TOPIK I–II</span><span>K-культура</span></div>
+            <div class="language-card__footer">
+              <div class="language-card__price"><span>Индивидуально · 60 мин</span><strong>от 2&nbsp;900&nbsp;₽</strong></div>
+              <button class="card-link js-choose-language" type="button" data-language="Корейский">Выбрать
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="service language-card reveal">
+            <div class="service__icon service__icon--lang" aria-hidden="true">ZH</div>
+            <h3>Китайский</h3>
+            <p>Китайский с нуля: постановка тонов, иероглифика и разговорная практика. Подготовка к HSK 1–5 для учёбы и бизнеса.</p>
+            <div class="service__tags"><span>С нуля</span><span>HSK 1–5</span><span>Тоны и речь</span></div>
+            <div class="language-card__footer">
+              <div class="language-card__price"><span>Индивидуально · 60 мин</span><strong>от 2&nbsp;900&nbsp;₽</strong></div>
+              <button class="card-link js-choose-language" type="button" data-language="Китайский">Выбрать
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="service language-card language-card--help reveal" data-delay="1">
+            <div class="service__icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><path d="m15.5 8.5-2 5-5 2 2-5 5-2Z" /></svg>
+            </div>
+            <h3>Не знаете, что выбрать?</h3>
+            <p>Не обязательно решать прямо сейчас. На бесплатной диагностике определим ваш уровень, цель и язык, который подойдёт именно вам.</p>
+            <div class="service__tags"><span>Подбор языка</span><span>Определение уровня</span><span>План обучения</span></div>
+            <div class="language-card__footer">
+              <a class="btn btn--ghost btn--sm" href="#lead-form">Помочь выбрать
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- ===== Блок 3. Обо мне ===== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-head__kicker">02 — Обо мне</span>
+          <h2 class="section-head__title">Знакомимся: <span class="gradient-text">Анна Соколова</span></h2>
+          <p class="section-head__sub">Преподаватель-полиглот и методист. Помогаю взрослым и подросткам говорить на пяти языках — без страха ошибок и зубрёжки.</p>
+        </div>
+
+        <div class="about">
+          <div class="about__text reveal">
+            <p>
+              Меня зовут Анна. Уже 9 лет я помогаю ученикам осваивать английский, немецкий, французский,
+              корейский и китайский — от первого занятия до переезда, экзамена и повышения в должности.
+            </p>
+            <p>
+              Я не заставляю заучивать правила ради правил. Мы сразу используем язык для ваших реальных
+              задач: заказать кофе, пройти собеседование, сдать IELTS или объясниться с врачом в Сеуле.
+              Поэтому прогресс чувствуется уже через месяц, а не «когда-нибудь потом».
+            </p>
+            <p>
+              Занимаюсь онлайн с учениками из России и других стран. Объясняю на русском столько, сколько
+              нужно, и постепенно перевожу вас на язык цели — в комфортном для вас темпе.
+            </p>
+
+            <ul class="about__facts">
+              <li><span>Опыт</span><strong>9 лет преподавания и 120+ учеников</strong></li>
+              <li><span>Подход</span><strong>практика с первого урока, без зубрёжки</strong></li>
+              <li><span>Формат</span><strong>онлайн из любой точки мира</strong></li>
+            </ul>
+          </div>
+
+          <div class="stats reveal" data-delay="1">
+            <div class="stat">
+              <div class="stat__num"><span class="counter" data-target="9">0</span>+</div>
+              <div class="stat__label">лет преподавания языков</div>
+            </div>
+            <div class="stat">
+              <div class="stat__num"><span class="counter" data-target="120">0</span>+</div>
+              <div class="stat__label">учеников из 12 стран</div>
+            </div>
+            <div class="stat">
+              <div class="stat__num"><span class="counter" data-target="5">0</span></div>
+              <div class="stat__label">языков преподаю и люблю</div>
+            </div>
+            <div class="stat">
+              <div class="stat__num"><span class="counter" data-target="94">0</span>%</div>
+              <div class="stat__label">учеников достигают цели за учебный год</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Блок 4. Методика ===== -->
+    <section class="section section--alt" id="method">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-head__kicker">03 — Методика</span>
+          <h2 class="section-head__title">Почему результат <span class="gradient-text">неизбежен</span></h2>
+          <p class="section-head__sub">Не «волшебная таблетка», а понятная система: цель, живая практика и обратная связь. Вот из чего она состоит.</p>
+        </div>
+
+        <div class="services">
+          <article class="service method-card reveal">
+            <div class="method-card__top">
+              <div class="service__icon service__icon--step" aria-hidden="true">01</div>
+              <span class="method__step">Цель</span>
+            </div>
+            <h3>Цель вместо абстрактного «учить язык»</h3>
+            <p>На первой встрече определяем, где вы будете применять язык через 3, 6 и 12 месяцев: работа, переезд, экзамен или путешествия. Под эту цель строим маршрут.</p>
+            <div class="service__tags"><span>Диагностика</span><span>Маршрут на 3–6–12 месяцев</span></div>
+          </article>
+
+          <article class="service method-card reveal" data-delay="1">
+            <div class="method-card__top">
+              <div class="service__icon service__icon--step" aria-hidden="true">02</div>
+              <span class="method__step">Практика</span>
+            </div>
+            <h3>70% урока говорите вы</h3>
+            <p>Никаких лекций на 40 минут. Новая тема сразу идёт в речь: диалоги, ролевые ситуации и разбор реальных кейсов из вашей жизни и профессии.</p>
+            <div class="service__tags"><span>Диалоги</span><span>Ролевые ситуации</span><span>Ваши реальные кейсы</span></div>
+          </article>
+
+          <article class="service method-card reveal">
+            <div class="method-card__top">
+              <div class="service__icon service__icon--step" aria-hidden="true">03</div>
+              <span class="method__step">Система</span>
+            </div>
+            <h3>Повторение и измеримый прогресс</h3>
+            <p>Слова и конструкции возвращаются на уроках и в домашних заданиях по системе интервальных повторений. Каждый месяц вы видите, что уже умеете и какой навык растёт следующим.</p>
+            <div class="service__tags"><span>Интервальные повторения</span><span>Трекинг навыков</span><span>Проверка ДЗ</span></div>
+          </article>
+
+          <article class="service method-card reveal" data-delay="1">
+            <div class="method-card__top">
+              <div class="service__icon service__icon--step" aria-hidden="true">04</div>
+              <span class="method__step">Контекст</span>
+            </div>
+            <h3>Живой язык, а не только учебник</h3>
+            <p>Подбираю аутентичные видео, подкасты, статьи и мемы под ваш уровень и интересы. Учимся на том, что цепляет, — поэтому мотивация не заканчивается на второй неделе.</p>
+            <div class="service__tags"><span>Подкасты и видео</span><span>Материалы по интересам</span><span>Поддержка в чате</span></div>
+          </article>
+        </div>
+
+        <div class="promise reveal">
+          <div class="promise__main">
+            <span class="promise__kicker">Ваш результат</span>
+            <h3 class="promise__title">Не обещаю «выучить язык за неделю». Обещаю систему, в которой вы <span class="gradient-text">заговорите</span>.</h3>
+            <p class="promise__text">Результат появляется, когда есть цель, регулярная практика и человек, который замечает ошибки и поддерживает. Организацию процесса я беру на себя — вам остаётся говорить.</p>
+            <a href="#lead-form" class="btn btn--primary">Хочу на бесплатную диагностику
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+            </a>
+          </div>
+          <ul class="promise__list">
+            <li>
+              <span class="promise__check" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg></span>
+              <div><strong>Первые фразы — уже на диагностике</strong><p class="promise__desc">Вы сами убедитесь, что говорить на новом языке реально и не страшно.</p></div>
+            </li>
+            <li>
+              <span class="promise__check" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg></span>
+              <div><strong>Прогресс, который видно каждый месяц</strong><p class="promise__desc">Чек-лист навыков, обратная связь и корректировка плана под ваш темп.</p></div>
+            </li>
+            <li>
+              <span class="promise__check" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg></span>
+              <div><strong>Честные условия без давления</strong><p class="promise__desc">Если после двух уроков поймёте, что формат не ваш, — верну оплату за остаток пакета.</p></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <!-- ===== Блок 5. Услуги, цены и заявка ===== -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-head__kicker">04 — Услуги и цены</span>
+          <h2 class="section-head__title">Инвестиция в язык, которая <span class="gradient-text">остаётся с вами</span></h2>
+          <p class="section-head__sub">Все форматы проходят онлайн. Первая диагностика бесплатна: на ней вы узнаете свой уровень и получите план, даже если решите заниматься самостоятельно.</p>
+        </div>
+
+        <div class="pricing">
+          <article class="price-card reveal">
+            <div class="price-card__head">
+              <span class="price-card__name">Старт</span>
+            </div>
+            <div class="price-card__price">
+              <span class="price-card__amount">0&nbsp;₽</span>
+              <span class="price-card__unit">/ 40 минут</span>
+            </div>
+            <p class="price-card__note">Онлайн · без оплаты и обязательств</p>
+            <p class="price-card__desc">Знакомимся, определяем уровень и цель. Вы уходите с понятным планом обучения и первыми фразами на языке.</p>
+            <ul class="price-card__features">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Определение уровня за 15 минут</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Цель и реальные сроки</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Персональный маршрут</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Ответы на все вопросы</li>
+            </ul>
+            <button class="btn btn--ghost js-choose-plan" type="button" data-plan="Бесплатная диагностика">Записаться бесплатно</button>
+          </article>
+
+          <article class="price-card price-card--featured reveal" data-delay="1">
+            <div class="price-card__head">
+              <span class="price-card__name">Индивидуально</span>
+              <span class="price-card__badge">Выбирают 8 из 10</span>
+            </div>
+            <div class="price-card__price">
+              <span class="price-card__amount">2&nbsp;900&nbsp;₽</span>
+              <span class="price-card__unit">/ 60 минут</span>
+            </div>
+            <p class="price-card__note">Пакет 8 занятий — 20&nbsp;880&nbsp;₽ · выгода 10%</p>
+            <p class="price-card__desc">Максимальный темп и программа полностью под вас: язык, цель, интенсивность и удобное время.</p>
+            <ul class="price-card__features">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Программа под вашу цель</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>70% урока — говорите вы</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Все материалы включены</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Проверка домашних заданий</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Поддержка в чате между уроками</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Перенос занятия за 12 часов</li>
+            </ul>
+            <button class="btn btn--primary js-choose-plan" type="button" data-plan="Индивидуально">Записаться индивидуально</button>
+          </article>
+
+          <article class="price-card reveal" data-delay="2">
+            <div class="price-card__head">
+              <span class="price-card__name">Мини-группа</span>
+            </div>
+            <div class="price-card__price">
+              <span class="price-card__amount">1&nbsp;700&nbsp;₽</span>
+              <span class="price-card__unit">/ 60 минут</span>
+            </div>
+            <p class="price-card__note">Пакет 8 занятий — 12&nbsp;800&nbsp;₽ · выгода 6%</p>
+            <p class="price-card__desc">3–4 человека одного уровня: живое общение, азарт и поддержка группы по цене ниже индивидуальных уроков.</p>
+            <ul class="price-card__features">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Группы 3–4 человека</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Подбор по уровню и цели</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Много разговорной практики</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Записи занятий остаются у вас</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Домашние задания с проверкой</li>
+            </ul>
+            <button class="btn btn--ghost js-choose-plan" type="button" data-plan="Мини-группа">Записаться в мини-группу</button>
+          </article>
+        </div>
+
+        <div class="contact contact--lead">
+          <div class="contact__info reveal">
+            <span class="section-head__kicker">Заявка на обучение</span>
+            <h3 class="contact__title">Сделайте первый шаг — <span class="gradient-text">бесплатно</span></h3>
+            <p class="contact__lead">
+              Оставьте имя и удобный способ связи. В течение 2 часов в рабочее время отвечу, задам пару
+              вопросов о вашей цели и предложу удобное время для диагностики. Без навязчивых звонков
+              и обязательств.
+            </p>
+
+            <ul class="contact__list">
+              <li>
+                <span class="contact__icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg>
+                </span>
+                <div><span class="contact__label">Скорость ответа</span><span class="contact__value">в течение 2 часов в рабочее время</span></div>
+              </li>
+              <li>
+                <span class="contact__icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3 7 9 6 9-6" /></svg>
+                </span>
+                <div><span class="contact__label">Email</span><a href="mailto:hello@anna-languages.ru">hello@anna-languages.ru</a></div>
+              </li>
+              <li>
+                <span class="contact__icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" /></svg>
+                </span>
+                <div><span class="contact__label">Формат</span><span class="contact__value">онлайн · из любой точки мира</span></div>
+              </li>
+            </ul>
+          </div>
+
+          <form class="form reveal" id="lead-form" data-delay="1" novalidate>
+            <div class="form__row">
+              <div class="field">
+                <label for="name">Ваше имя</label>
+                <input type="text" id="name" name="name" placeholder="Как к вам обращаться" required minlength="2" autocomplete="name" />
+              </div>
+              <div class="field">
+                <label for="contact">Telegram, WhatsApp или email</label>
+                <input type="text" id="contact" name="contact" placeholder="@nickname или телефон" required autocomplete="tel" />
+              </div>
+            </div>
+
+            <div class="form__row">
+              <div class="field">
+                <label for="language">Какой язык интересует?</label>
+                <select id="language" name="language" required>
+                  <option value="">Выберите язык</option>
+                  <option value="Английский">Английский</option>
+                  <option value="Немецкий">Немецкий</option>
+                  <option value="Французский">Французский</option>
+                  <option value="Корейский">Корейский</option>
+                  <option value="Китайский">Китайский</option>
+                  <option value="Пока не определился(-ась)">Пока не определился(-ась)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="format">Формат занятий</label>
+                <select id="format" name="format" required>
+                  <option value="">Выберите формат</option>
+                  <option value="Бесплатная диагностика">Бесплатная диагностика · 0 ₽</option>
+                  <option value="Индивидуально">Индивидуально · 60 минут</option>
+                  <option value="Мини-группа">Мини-группа · 60 минут</option>
+                  <option value="Пока не знаю">Пока не знаю — подскажите</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="goal">Ваша цель или вопрос <span class="field__optional">необязательно</span></label>
+              <textarea id="goal" name="goal" placeholder="Например: хочу сдать IELTS на 7.0 через 8 месяцев или переехать в Германию"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary form__submit">
+              Получить бесплатную диагностику
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z" /><path d="M22 2 11 13" /></svg>
+            </button>
+            <p class="form__note">Нажимая кнопку, вы соглашаетесь на обработку персональных данных. Отвечаю в течение 2 часов в рабочее время.</p>
+            <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+    <!-- ===== Блок 6. Отзывы ===== -->
+    <section class="section section--alt" id="reviews">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-head__kicker">05 — Отзывы</span>
+          <h2 class="section-head__title">Истории учеников, которые<br><span class="gradient-text">уже говорят</span></h2>
+          <p class="section-head__sub">Разные языки, цели и сроки — и один общий результат: язык перестал быть барьером.</p>
+          <div class="rating-line" aria-label="Средняя оценка учеников: 4.9 из 5">
+            <span class="rating-line__stars" aria-hidden="true">★★★★★</span>
+            <strong>4.9 из 5</strong>
+            <span>· средняя оценка по отзывам учеников</span>
+          </div>
+        </div>
+
+        <div class="works works--reviews">
+          <article class="work review reveal">
+            <div class="work__preview work__preview--1">
+              <div class="review-bubble">
+                <div class="review-bubble__top">
+                  <span class="review-stars" role="img" aria-label="Оценка 5 из 5">★★★★★</span>
+                  <span class="review-bubble__metric">IELTS 7.5</span>
+                </div>
+                <p class="review-bubble__quote">«Сдала IELTS с первого раза — 7.5!»</p>
+                <div class="review-bubble__author">
+                  <span class="review-bubble__avatar" aria-hidden="true">М</span>
+                  <span><strong>Мария, 24 года</strong><small>Английский · 7 месяцев</small></span>
+                </div>
+              </div>
+            </div>
+            <div class="work__info">
+              <span class="work__cat">Английский · Подготовка к IELTS</span>
+              <h3>Из тревоги — в Университет Лидса</h3>
+              <p>«Ещё год назад я боялась speaking и плакала над эссе. С Анной за 7 месяцев дошла до 7.5 и получила оффер University of Leeds. Она не даёт заучить — она учит думать на языке».</p>
+              <div class="work__tags"><span>Старт: B1</span><span>7 месяцев</span><span>Цель достигнута</span></div>
+            </div>
+          </article>
+
+          <article class="work review reveal" data-delay="1">
+            <div class="work__preview work__preview--2">
+              <div class="review-bubble">
+                <div class="review-bubble__top">
+                  <span class="review-stars" role="img" aria-label="Оценка 5 из 5">★★★★★</span>
+                  <span class="review-bubble__metric">B1 → B2</span>
+                </div>
+                <p class="review-bubble__quote">«Провёл презентацию проекта на немецком!»</p>
+                <div class="review-bubble__author">
+                  <span class="review-bubble__avatar" aria-hidden="true">Д</span>
+                  <span><strong>Дмитрий, 34 года</strong><small>Немецкий · 6 месяцев</small></span>
+                </div>
+              </div>
+            </div>
+            <div class="work__info">
+              <span class="work__cat">Немецкий · Переезд в Берлин</span>
+              <h3>Заговорил на встречах в Берлине</h3>
+              <p>«Переехал в Берлин по работе и первые месяцы молчал на встречах. Через 6 месяцев занятий провёл презентацию проекта на немецком. Стало хватать лексики и, главное, смелости говорить».</p>
+              <div class="work__tags"><span>Старт: A2</span><span>6 месяцев</span><span>Работа в Германии</span></div>
+            </div>
+          </article>
+
+          <article class="work review reveal" data-delay="2">
+            <div class="work__preview work__preview--3">
+              <div class="review-bubble">
+                <div class="review-bubble__top">
+                  <span class="review-stars" role="img" aria-label="Оценка 5 из 5">★★★★★</span>
+                  <span class="review-bubble__metric">DELF B2 · 78/100</span>
+                </div>
+                <p class="review-bubble__quote">«Сдала DELF B2 с первого раза!»</p>
+                <div class="review-bubble__author">
+                  <span class="review-bubble__avatar" aria-hidden="true">Е</span>
+                  <span><strong>Екатерина, 29 лет</strong><small>Французский · 5 месяцев</small></span>
+                </div>
+              </div>
+            </div>
+            <div class="work__info">
+              <span class="work__cat">Французский · DELF B2</span>
+              <h3>Магистратура во Франции — мечта сбылась</h3>
+              <p>«Готовилась к DELF B2 для поступления в магистратуру. Анна разложила всё по полочкам: структура эссе, аргументы, живая речь. Сдала с первого раза — 78 из 100».</p>
+              <div class="work__tags"><span>Старт: B1</span><span>5 месяцев</span><span>DELF B2 сдан</span></div>
+            </div>
+          </article>
+
+          <article class="work review reveal">
+            <div class="work__preview work__preview--4">
+              <div class="review-bubble">
+                <div class="review-bubble__top">
+                  <span class="review-stars" role="img" aria-label="Оценка 5 из 5">★★★★★</span>
+                  <span class="review-bubble__metric">TOPIK II · 4 уровень</span>
+                </div>
+                <p class="review-bubble__quote">«Смотрю дорамы без субтитров!»</p>
+                <div class="review-bubble__author">
+                  <span class="review-bubble__avatar" aria-hidden="true">С</span>
+                  <span><strong>София, 19 лет</strong><small>Корейский · 11 месяцев</small></span>
+                </div>
+              </div>
+            </div>
+            <div class="work__info">
+              <span class="work__cat">Корейский · TOPIK II</span>
+              <h3>От хангыля — к учёбе в Сеуле</h3>
+              <p>«Хангыль казался невозможным, а через год я уже смотрела дорамы без субтитров и сдала TOPIK II на 4 уровень. Уроки такие живые, что я ждала каждое занятие».</p>
+              <div class="work__tags"><span>Старт: с нуля</span><span>11 месяцев</span><span>Поступила в Сеул</span></div>
+            </div>
+          </article>
+
+          <article class="work review reveal" data-delay="1">
+            <div class="work__preview work__preview--5">
+              <div class="review-bubble">
+                <div class="review-bubble__top">
+                  <span class="review-stars" role="img" aria-label="Оценка 5 из 5">★★★★★</span>
+                  <span class="review-bubble__metric">HSK 4</span>
+                </div>
+                <p class="review-bubble__quote">«Сам веду переговоры с фабрикой!»</p>
+                <div class="review-bubble__author">
+                  <span class="review-bubble__avatar" aria-hidden="true">А</span>
+                  <span><strong>Артём, 27 лет</strong><small>Китайский · 10 месяцев</small></span>
+                </div>
+              </div>
+            </div>
+            <div class="work__info">
+              <span class="work__cat">Китайский · HSK 4 и бизнес</span>
+              <h3>HSK 4 и переговоры с поставщиками</h3>
+              <p>«Китайские тоны были для меня болью. Но система Анны с аудированием и повторением сработала: через 10 месяцев сдал HSK 4 и теперь сам веду переписку с фабрикой в Гуанчжоу».</p>
+              <div class="work__tags"><span>Старт: с нуля</span><span>10 месяцев</span><span>HSK 4 сдан</span></div>
+            </div>
+          </article>
+
+          <article class="work review reveal" data-delay="2">
+            <div class="work__preview work__preview--6">
+              <div class="review-bubble">
+                <div class="review-bubble__top">
+                  <span class="review-stars" role="img" aria-label="Оценка 5 из 5">★★★★★</span>
+                  <span class="review-bubble__metric">Оффер Senior Manager</span>
+                </div>
+                <p class="review-bubble__quote">«Получила работу в международной компании!»</p>
+                <div class="review-bubble__author">
+                  <span class="review-bubble__avatar" aria-hidden="true">О</span>
+                  <span><strong>Ольга, 38 лет</strong><small>Английский · 4 месяца</small></span>
+                </div>
+              </div>
+            </div>
+            <div class="work__info">
+              <span class="work__cat">Английский · Карьера</span>
+              <h3>Оффер Senior Manager за 4 месяца</h3>
+              <p>«Мне нужен был английский для собеседований в международной компании. Проработали CV, самопрезентацию и вопросы интервьюера. Получила оффер на позицию Senior Manager».</p>
+              <div class="work__tags"><span>Старт: B1+</span><span>4 месяца</span><span>Карьера выросла</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- ===== Блок 7. Финальный призыв ===== -->
+    <section class="section cta-final" id="start">
+      <div class="container">
+        <div class="cta-box reveal">
+          <div class="cta-box__content">
+            <span class="cta-box__kicker">06 — Начнём?</span>
+            <h2 class="cta-box__title">Через 3 месяца вы будете <span>говорить</span>.<br>Через год — думать на языке.</h2>
+            <p class="cta-box__text">
+              Запишитесь на бесплатную диагностику: определим уровень, сформулируем цель и составим
+              маршрут. Даже если вы никогда не учили язык или «всё забыли» — начнём с вашей точки.
+            </p>
+            <ul class="cta-box__points">
+              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>40 минут онлайн</li>
+              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>0 ₽ и без обязательств</li>
+              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Персональный план останется у вас</li>
+            </ul>
+            <div class="cta-box__buttons">
+              <a href="#lead-form" class="btn btn--white">Записаться на диагностику
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+              </a>
+              <a href="https://t.me/" target="_blank" rel="noopener" class="btn btn--cta-ghost">Написать в Telegram</a>
+            </div>
+          </div>
+
+          <div class="cta-langs" aria-hidden="true">
+            <div class="cta-lang"><strong>EN</strong><span>English</span></div>
+            <div class="cta-lang"><strong>DE</strong><span>Deutsch</span></div>
+            <div class="cta-lang"><strong>FR</strong><span>Français</span></div>
+            <div class="cta-lang"><strong>KO</strong><span>한국어</span></div>
+            <div class="cta-lang cta-lang--wide"><strong>中文</strong><span>ZH · 普通话</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Подвал ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a class="logo logo--sm" href="#home" aria-label="Анна Соколова — наверх">АС<span>.</span></a>
+      <p>© <span id="year">2026</span> Анна Соколова · преподаватель иностранных языков</p>
+      <a class="footer__top" href="#home">Наверх
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6" /></svg>
+      </a>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Наверх">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6" /></svg>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
